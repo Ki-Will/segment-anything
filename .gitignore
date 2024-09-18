@@ -33,10 +33,10 @@ model_ts*.txt
 
 # editor settings
 .idea
-.vscode
 _darcs
 
 # demo 
 **/node_modules
 yarn.lock
 package-lock.json
+config.bat

@@ -13,6 +13,8 @@ import json
 import os
 from typing import Any, Dict, List
 
+import utils.transport
+import utils.session
 parser = argparse.ArgumentParser(
     description=(
         "Runs automatic mask generation on an input image or directory of images, "
